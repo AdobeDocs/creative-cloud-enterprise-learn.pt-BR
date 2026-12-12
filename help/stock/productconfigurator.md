@@ -30,4 +30,4 @@ ht-degree: 0%
 
 Use o poder da interatividade, animação e arte editável do Adobe [!DNL Stock] para apresentar informações financeiras de maneira visual.
 
->[!VIDEO](https://video.tv.adobe.com/v/331832?hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509516?captions=por_br&hidetitle=true)

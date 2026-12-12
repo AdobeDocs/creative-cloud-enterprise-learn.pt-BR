@@ -32,4 +32,4 @@ ht-degree: 0%
 
 Personalize a arte vetorial do Adobe [!DNL Stock] para criar uma animação de tela de carregamento de arrefecimento para um aplicativo móvel.
 
->[!VIDEO](https://video.tv.adobe.com/v/331814?hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509424?captions=por_br&hidetitle=true)

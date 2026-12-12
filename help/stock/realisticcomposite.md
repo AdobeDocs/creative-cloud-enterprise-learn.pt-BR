@@ -30,4 +30,4 @@ ht-degree: 0%
 
 Reúna duas ótimas fotos do Adobe [!DNL Stock] para atrair pessoas para suas publicações nas redes sociais.
 
->[!VIDEO](https://video.tv.adobe.com/v/331836?hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509461?captions=por_br&hidetitle=true)

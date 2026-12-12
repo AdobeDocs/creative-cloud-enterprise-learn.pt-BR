@@ -35,4 +35,4 @@ ht-degree: 0%
 
 Permita que seus emails sejam movidos com Animação de parada com o Adobe [!DNL Stock] e o Photoshop.
 
->[!VIDEO](https://video.tv.adobe.com/v/331838?hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509479?captions=por_br&hidetitle=true)
