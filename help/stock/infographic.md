@@ -30,4 +30,4 @@ ht-degree: 0%
 
 Combine uma variedade de ativos do Adobe [!DNL Stock] para comunicar diretrizes na forma de infográficos visualmente atraentes.
 
->[!VIDEO](https://video.tv.adobe.com/v/331811?hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509503?captions=por_br&hidetitle=true)

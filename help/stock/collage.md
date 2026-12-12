@@ -32,4 +32,4 @@ ht-degree: 0%
 
 Crie pôsteres que chamem a atenção. Encontre imagens relevantes no Adobe [!DNL Stock] e crie uma colagem no Adobe Illustrator que tenha um efeito 3D atraente.
 
->[!VIDEO](https://video.tv.adobe.com/v/331805?hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509290?captions=por_br&hidetitle=true)

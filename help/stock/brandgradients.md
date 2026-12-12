@@ -30,4 +30,4 @@ ht-degree: 0%
 
 Traga a animação para os gráficos do informativo com vetores editáveis para o Adobe [!DNL Stock].
 
->[!VIDEO](https://video.tv.adobe.com/v/331809?hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509407?captions=por_br&hidetitle=true)
